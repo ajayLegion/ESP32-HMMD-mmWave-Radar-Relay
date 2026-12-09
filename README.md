@@ -1,4 +1,5 @@
 # ESP32 HMMD mmWave Radar Relay Controller
+![Logo](image.png)
 
 An ESP32-based presence-detection system that reads HMMD mmWave radar
 messages over UART and controls a relay according to detected presence
