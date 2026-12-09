@@ -137,4 +137,4 @@ controls only one relay output.
 
 ## License
 
-Choose and add a license before publishing or reusing this project.
+Mit Licence
